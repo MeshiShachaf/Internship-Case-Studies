@@ -1,4 +1,4 @@
-Modular Sensor Test Rig Design for Overseas Deployment
+# Modular Sensor Test Rig Design for Overseas Deployment
 
 Confidentiality & NDA Notice: This case study provides a high-level engineering overview of modular test rig designs completed during my internship at Vimaan Robotics. In compliance with Non-Disclosure Agreements (NDAs), all proprietary CAD assemblies, sensor geometries, vendor part numbers, and internal test tolerances have been omitted.
 
