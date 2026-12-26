@@ -1,11 +1,10 @@
 Assembly Tooling & COTS Fixturing Integration
 
-Confidentiality & NDA Notice: This case study provides a high-level engineering overview of manufacturing tooling integration completed during my internship at Ancora Heart. In compliance with Non-Disclosure Agreements (NDAs), all proprietary part geometries, vendor part numbers, internal tolerances, and cleanroom photos have been omitted.
-← Back to Case Studies Index
+Confidentiality & NDA Notice: This case study provides a engineering overview of tooling integration completed during my internship at Ancora Heart. In compliance with Non-Disclosure Agreements (NDAs), all proprietary part geometries, vendor part numbers, internal tolerances, and cleanroom photos have been omitted.
 
 Project Overview
 
-• Role: Manufacturing / Mechanical Engineering Intern
+• Role: Research and Development Engineering Intern
 • Organization: Ancora Heart (Class III Medical Devices)
 • Core Focus: Commercial Off-The-Shelf (COTS) Tooling Parts Selection, Assembly Ergonomics, Procurement & Quality Compliance (ISO 13485)
 
@@ -16,11 +15,10 @@ The objective was to identify, evaluate, procure, and qualify Commercial Off-The
 
 Engineering Approach
 
-
 1. Assembly Line Requirements Gathering
 
-• Collaborated directly with assembly technicians and manufacturing engineers to observe existing workflows, operator hand positioning, and pain points during delicate assembly steps.
-• Translated qualitative operator feedback and product handling constraints into measurable engineering requirements (e.g., clamping force limits, surface contact materials, ESD/cleanroom compatibility, and footprint constraints).
+• Collaborated directly with assembly technicians and manufacturing engineers to identify the gauge tools used most often.
+• Translated qualitative operator feedback and product handling constraints into measurable engineering requirements (e.g., surface contact materials, ESD/cleanroom compatibility, and footprint constraints).
 
 2. COTS Component Sourcing & Trade-Off Analysis
 
@@ -33,12 +31,11 @@ Engineering Approach
 3. Prototyping, Procurement & Line Integration
 
 • Coordinated with procurement and external vendors to source evaluation samples and qualify production-ready tooling quantities.
-• Conducted hands-on fit checks and benchtop trials with the assembly crew to validate tooling performance under realistic operating conditions.
-• Iterated on modular COTS configurations based on technician feedback prior to final production release.
+• Conducted hands-on fit checks and benchtop trials to validate tooling performance.
 • Supported quality documentation updates (Work Instructions and tooling qualification records) to standardize operator usage on the production floor.
 
 Key Outcomes & Skills Demonstrated
 
-• Cost & Lead-Time Avoidance: Eliminated custom machining lead times by sourcing and qualifying COTS components to solve production workholding needs.
-• Operator-Centered Manufacturing: Improved assembly consistency and ergonomics by involving end-users early in the tooling selection and bench-testing loop.
+• Cost & Lead-Time Avoidance: Eliminated custom machining lead times by sourcing and qualifying COTS components to solve production needs. Reduced procurement costs by identifying tool replacements for more costly tool sets.
+• Operator-Centered Manufacturing: Improved assembly consistency and ergonomics by involving end-users early in the tooling selection.
 • Regulated Quality Execution: Aligned vendor evaluation, procurement, and documentation with ISO 13485 manufacturing standards.
