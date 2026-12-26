@@ -1,4 +1,4 @@
-Catheter Braiding Machine Retrofit
+# Catheter Braiding Machine Retrofit
 
 Confidentiality & NDA Notice: This case study provides a engineering overview of production equipment modernization completed during my internship at Ancora Heart. In compliance with Non-Disclosure Agreements (NDAs), all proprietary CAD assemblies, electrical schematics, braid parameters, internal equipment layouts, and cleanroom photos have been omitted.
 
