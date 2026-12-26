@@ -1,4 +1,4 @@
-Assembly Tooling & COTS Fixturing Integration
+# Assembly Tooling & COTS Fixturing Integration
 
 Confidentiality & NDA Notice: This case study provides a engineering overview of tooling integration completed during my internship at Ancora Heart. In compliance with Non-Disclosure Agreements (NDAs), all proprietary part geometries, vendor part numbers, internal tolerances, and cleanroom photos have been omitted.
 
