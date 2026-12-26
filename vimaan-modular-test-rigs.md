@@ -4,8 +4,8 @@ Confidentiality & NDA Notice: This case study provides a high-level engineering 
 
 Project Overview
 
-• Role: Robotics / Mechanical Engineering Intern
-• Organization: Vimaan Robotics (Warehouse Automation & Computer Vision)
+• Role: Robotics and Integration Engineering Intern
+• Organization: Vimaan Robotics (Warehouse Automation)
 • Core Focus: Modular Mechanical Design, Design-to-Cost (~$200 Budget), Analytical Verification & Multi-Region BOM Planning
 • Tools & Methods: SolidWorks, Hand/Analytical Structural Calculations, DFM/DFA, Multi-Tier BOMs
 
